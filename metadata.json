@@ -1,0 +1,7 @@
+{
+  "name": "HistoryApp",
+  "description": "An educational platform that transforms learning by replacing text-based articles with curated videos and adds a geographical-historical dimension for exploration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
